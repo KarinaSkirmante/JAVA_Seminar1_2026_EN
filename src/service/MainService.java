@@ -12,6 +12,8 @@ import java.util.Random;
  */
 //just a comment
 
+
+//another comment
 /**
  * @author Karina Skirmante
  * @version 0.01
